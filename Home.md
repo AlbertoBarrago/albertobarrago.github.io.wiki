@@ -5,7 +5,7 @@ This wiki provides more in-depth information about my personal webcard site, [al
 **Sections:**
 
 * [About](About) - Learn more about me and my background.
-* [Project](Projects) - Explore the project I've worked on.
+* [Project](Project) - Explore the project I've worked on.
 * [Skills](Skills) - See a detailed list of my technical and soft skills.
 * [Contact](Contact) - Find the best ways to get in touch.
 * [Tech Stack](Tech-Stack) - Discover the technologies used to build this site.
